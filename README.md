@@ -104,7 +104,7 @@ Result = 60
 
 ## Author
 
-**[Your Name]**
+**Muhammad Umair Ahmad**
 Programming Fundamentals Project
 
 ## License
