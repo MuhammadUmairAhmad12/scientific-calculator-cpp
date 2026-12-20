@@ -104,8 +104,7 @@ Result = 60
 
 ## Author
 
-**Muhammad Umair Ahmad**
-Programming Fundamentals Project
+**Muhammad Umair Ahmad**, BSCS, University of Lahore. Programming Fundamentals Project.
 
 ## License
 
